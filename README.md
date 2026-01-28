@@ -61,9 +61,18 @@ The AI agent understands natural language messages from users and performs appoi
 
 ## 📸 Screenshots
 
-<img width="1920" height="1080" alt="git1" src="https://github.com/user-attachments/assets/e6c54a87-2d30-48f9-a503-58142cb92baa" />
-<img width="960" height="474" alt="git2" src="https://github.com/user-attachments/assets/3a29c5f2-cefc-4479-890f-c2c2dc440c38" />
-<img width="1920" height="1080" alt="gitentire" src="https://github.com/user-attachments/assets/a4d7228b-95fc-477a-b942-460384f104f2" />
-<img width="960" height="540" alt="PatientSheet" src="https://github.com/user-attachments/assets/54de0f5b-79d1-4503-bf17-33508ecb7dda" />
-<img width="960" height="540" alt="AppointmentSheet" src="https://github.com/user-attachments/assets/f4df5750-1a56-46fb-ae00-3c6b78f7493b" />
-<img width="960" height="540" alt="gitpayment" src="https://github.com/user-attachments/assets/ea573681-1d58-4999-83dd-d88eae3831a4" />
+<img width="1920" height="1080" alt="git1" src="https://github.com/user-attachments/assets/a096dccf-d4be-494a-907a-82085c78ddf2" />
+<img width="960" height="474" alt="git2" src="https://github.com/user-attachments/assets/beb0d5fc-db14-4eaa-9c5b-e957e276324a" />
+<img width="1920" height="1080" alt="gitentire" src="https://github.com/user-attachments/assets/25fac942-3c85-4372-9b43-67a20f14c452" />
+<img width="960" height="540" alt="PatientSheet" src="https://github.com/user-attachments/assets/80904215-75d9-41b0-ae15-6e2f6de4ed56" />
+<img width="960" height="540" alt="AppointmentSheet" src="https://github.com/user-attachments/assets/11e1d4d9-80ed-4e67-8838-9a6c65787683" />
+<img width="960" height="540" alt="gitpayment" src="https://github.com/user-attachments/assets/7fd634c0-d323-45fa-ba31-712234d7a555" />
+
+
+
+
+
+
+
+
+
